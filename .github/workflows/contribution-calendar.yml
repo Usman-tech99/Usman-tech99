@@ -12,10 +12,8 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Generate contribution calendar
-        uses: pipipi-dev/gcchart@v1
+      - uses: pipipi-dev/gcchart@v1
         with:
           github_user_name: Usman-tech99
           github_token: ${{ secrets.GITHUB_TOKEN }}
