@@ -1,9 +1,9 @@
 
-name: Update Contribution Calendar
+name: Profilescape Contribution Calendar
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -12,10 +12,15 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: pipipi-dev/gcchart@v1
+      - name: Generate contribution calendar
+        uses: chethandvg/profilescape-grid@v1
         with:
-          github_user_name: Usman-tech99
+          username: Usman-tech99
+          readme: README.md
+          cards: grid
+          modes: dark
+          animate: true
+          history: year
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          outputs: |
-            contributions.svg
