@@ -14,14 +14,26 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate contribution calendar
-        uses: chethandvg/profilescape-grid@v1
+      - uses: chethandvg/profilescape-grid@v1
         with:
           username: Usman-tech99
           readme: README.md
           cards: grid
-          theme: github
           modes: dark
           animate: true
           history: year
-          github_token: ${{ secrets.GITHUB_TOKEN }}
+          theme: aurora
+          config: |
+            {
+              "options": {
+                "grid": {
+                  "colors": [
+                    "#161b22",
+                    "#0e4429",
+                    "#006d32",
+                    "#26a641",
+                    "#39d353"
+                  ]
+                }
+              }
+            }
