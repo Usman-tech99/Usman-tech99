@@ -152,13 +152,15 @@ A platform designed to make job discovery easier by bringing career opportunitie
 
 ---
 
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Usman-tech99&theme=darkhub&no-frame=true&no-bg=true&margin-w=6" width="100%" alt="GitHub Trophies" />
+<img src="./trophies.svg" width="100%" alt="GitHub Trophies"/>
 
 </div>
+
 
 ---
 
