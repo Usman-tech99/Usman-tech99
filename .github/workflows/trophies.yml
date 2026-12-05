@@ -3,7 +3,7 @@ name: Update GitHub Trophies
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,14 +17,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Generate Trophy
+      - name: Generate Trophies
         uses: soulteary/github-profile-trophy-action@v1
         with:
           options: 'username=Usman-tech99&theme=darkhub&column=7&margin-w=10&margin-h=10&no-frame=true'
           path: assets/trophies.svg
-          token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
-      - name: Commit Trophy
+      - name: Commit Trophies
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
