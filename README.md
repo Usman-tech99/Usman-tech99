@@ -162,12 +162,16 @@ A platform designed to make job discovery easier by bringing career opportunitie
 
 ---
 
-## 📈 Contribution Activity
 
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Usman-tech99/Usman-tech99/output/activity-graph.svg" width="100%" alt="Contribution Graph" />
+<img
+  src="https://raw.githubusercontent.com/Usman-tech99/Usman-tech99/output/contributions.svg"
+  width="100%"
+  alt="GitHub Contribution Calendar"
+/>
 
 </div>
 
