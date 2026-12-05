@@ -163,17 +163,12 @@ A platform designed to make job discovery easier by bringing career opportunitie
 ---
 
 
+
 ## 📈 Contribution Activity
 
-<div align="center">
+<!-- profilescape:start -->
+<!-- profilescape:end -->
 
-<img
-  src="https://raw.githubusercontent.com/Usman-tech99/Usman-tech99/output/contributions.svg"
-  width="100%"
-  alt="GitHub Contribution Calendar"
-/>
-
-</div>
 
 ---
 
