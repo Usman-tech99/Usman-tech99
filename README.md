@@ -164,15 +164,15 @@ A platform designed to make job discovery easier by bringing career opportunitie
 
 ## 📈 Contribution Activity
 
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Usman-tech99&bg_color=0d1117&color=8ee6a3&line=2e8b57&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+<img src="https://raw.githubusercontent.com/Usman-tech99/Usman-tech99/output/activity-graph.svg" width="100%" alt="Contribution Graph" />
 
 </div>
 
 ---
 
-<div align="center">
 
 ### 💚 Keep Building. Keep Learning.
 
