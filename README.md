@@ -153,13 +153,17 @@ A platform designed to make job discovery easier by bringing career opportunitie
 ---
 
 
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="./trophies.svg" width="100%" alt="GitHub Trophies"/>
+<img src="./assets/trophies.svg"
+     width="100%"
+     alt="GitHub Profile Trophies"/>
 
 </div>
+
 
 
 ---
